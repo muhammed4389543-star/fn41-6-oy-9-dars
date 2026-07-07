@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>{{ loyiha_nomi }}</h1>
+    <p>Jami filmlar: {{ jami_filmlar }}</p>
+    <p>Faol filmlar: {{ faol_filmlar }}</p>
+
+    <h3>Eng yuqori reytingli 5 ta film:</h3>
+    <ul>
+        {% for film in top_filmlar %}
+        <li>{{ film.nomi }} - Reyting: {{ film.reyting }}</li>
+        {% endfor %}
+    </ul>
+
+<a href="{% url 'filmlar_royxati' %}">Barcha filmlar</a>
+</body>
+</html>

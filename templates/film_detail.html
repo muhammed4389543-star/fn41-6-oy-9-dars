@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <a href="{% url 'bosh_sahifa' %}">Bosh sahifaga qaytish</a>
+    <h1>{{ film.nomi }}</h1>
+    <p>Rejissyor: {{ film.rejissyor }}</p>
+    <p>Chiqarilgan yil: {{ film.chiqarilgan_yil }}</p>
+    <p>Janr: {{ film.janr }}</p>
+    <p>Reyting: {{ film.reyting }}</p>
+    <p>Holati: {% if film.faol %} Faol {% else %} Faol emas {% endif %}</p>
+
+<a href="{% url 'filmlar_royxati' %}">Ro'yxatga qaytish</a>
+</body>
+</html>
